@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <div style="margin-left:auto;padding-right:16px"><button id="logoutBtn">Logout</button></div>
+  </header>
+  <main style="padding:16px;max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+    <section>
+      <h2>Upload PDF</h2>
+      <form id="uploadForm">
+        <label>Level:
+          <select name="level" id="uploadLevel"></select>
+        </label>
+        <label>File:
+          <input type="file" name="file" accept="application/pdf" required />
+        </label>
+        <button type="submit">Upload</button>
+      </form>
+      <div id="uploadStatus"></div>
+    </section>
+
+    <section>
+      <h2>Files</h2>
+      <div class="selectors">
+        <label>Level:
+          <select id="levelSelectAdmin"></select>
+        </label>
+        <label class="search">
+          <input id="searchInputAdmin" placeholder="Search filenames..." />
+        </label>
+        <button id="searchBtnAdmin">Search</button>
+      </div>
+      <ul id="fileListAdmin"></ul>
+    </section>
+  </main>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

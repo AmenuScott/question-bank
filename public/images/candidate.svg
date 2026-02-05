@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="20" fill="#f8fafc" />
+  <circle cx="100" cy="80" r="44" fill="#cfe8ff" />
+  <rect x="40" y="130" width="120" height="40" rx="10" fill="#e6eef8" />
+  <text x="100" y="142" font-size="14" text-anchor="middle" fill="#0f172a" font-family="sans-serif">Candidate</text>
+</svg>

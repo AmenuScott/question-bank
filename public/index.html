@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+    <title>Question's Bank</title>
+  </head>
+<body>
+  <header class="site-header">
+    <div class="crest">
+      <img src="/images/crest.svg" alt="School crest">
+    </div>
+    <h1 class="site-title">Question's Bank</h1>
+    <button id="menuBtn" class="menu-btn" aria-label="menu">☰</button>
+    <div id="menu" class="menu" aria-hidden="true">
+      <a href="/login">Admin</a>
+    </div>
+  </header>
+
+  <div class="bg-illustrations" aria-hidden="true">
+    <img src="/images/book.svg" class="bg-ill book" alt="" />
+    <img src="/images/cap.svg" class="bg-ill cap" alt="" />
+    <img src="/images/notebook.svg" class="bg-ill notebook" alt="" />
+  </div>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="candidate">
+        <img id="candidatePhoto" src="/images/candidate.jpg" alt="candidate" class="candidate-photo" onerror="this.onerror=null;this.src='/images/candidate.svg'">
+        <h2 class="candidate-name">Vote LOKKO IMMACULATE DEDEI for General Secretary</h2>
+        <p class="slogan">Transparent. Responsible. Student-first.</p>
+      </div>
+      <div class="hero-message">
+        <p>This platform provides easy access to past papers and study materials organized by year and course — supporting every student's success.</p>
+        <a class="cta" href="#browse">Browse Files</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="browse" class="card">
+      <h2>Browse & Download</h2>
+      <div class="selectors">
+        <label>Level:
+          <select id="yearSelect"></select>
+        </label>
+        <label class="search">
+          <input id="searchInput" placeholder="Search filenames..." />
+        </label>
+        <button id="searchBtn">Search</button>
+      </div>
+      <ul id="fileList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

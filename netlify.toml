@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+  command = ""
+
+# Note: This project contains a Node/Express backend (server.js).
+# Netlify will only host the static frontend located in `public/`.
+# For backend, use Render/Vercel/Railway and point frontend API calls to that URL.
